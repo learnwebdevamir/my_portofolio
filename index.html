@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>AMIRUL MADJID IBRAHIM - DATA ANALYST</title>
+        <style>
+:root {
+--primary: #06b6d4;
+--secondary: #0f172a;
+--bg: #f9fafb;
+--text: #1e293b;
+}
+@media (prefers-color-scheme: dark) {
+:root {
+--bg: #0f172a;
+--text: #f1f5f9;
+--secondary: #1e293b;
+}
+}
+body {
+font-family: "Inter", sans-serif;
+margin: 0;
+padding: 0;
+background-color: var(--bg);
+color: var(--text);
+line-height: 1.6;
+}
+header {
+background: linear-gradient(135deg, var(--primary), #3b82f6);
+color: white;
+padding: 2rem 1rem;
+text-align: center;
+
+position: sticky;
+top: 0;
+z-index: 50;
+}
+header h1 {
+margin: 0 0 1rem 0;
+font-size: 1.8rem;
+}
+nav ul {
+list-style: none;
+padding: 0;
+display: flex;
+justify-content: center;
+gap: 1.5rem;
+flex-wrap: wrap;
+margin: 0;
+}
+nav a {
+color: white;
+text-decoration: none;
+font-weight: 600;
+transition: color 0.3s ease;
+}
+nav a:hover {
+color: #facc15;
+}
+main {
+max-width: 1100px;
+margin: 2rem auto;
+padding: 1rem;
+}
+section {
+margin-bottom: 4rem;
+}
+h2 {
+margin-bottom: 1rem;
+font-size: 1.6rem;
+color: var(--primary);
+}
+/* Hero */
+#hero {
+text-align: center;
+
+}
+#hero img {
+max-width: 100%;
+border-radius: 1rem;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+#hero figcaption {
+margin-top: 1rem;
+font-style: italic;
+}
+/* Tentang */
+#tentang p {
+margin-bottom: 1rem;
+}
+aside {
+background-color: var(--secondary);
+color: white;
+padding: 1rem;
+border-radius: 0.75rem;
+margin-top: 1.5rem;
+}
+/* Proyek */
+.project-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 1.5rem;
+}
+.project-item {
+background: white;
+border-radius: 0.75rem;
+padding: 1.2rem;
+text-align: center;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+@media (prefers-color-scheme: dark) {
+.project-item {
+background: #1e293b;
+}
+}
+.project-item:hover {
+transform: translateY(-6px);
+
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.project-item img {
+max-width: 100%;
+border-radius: 0.5rem;
+margin-bottom: 1rem;
+}
+/* Kontak */
+address {
+font-style: normal;
+background: var(--secondary);
+color: white;
+padding: 1rem;
+border-radius: 0.75rem;
+}
+address a {
+color: #facc15;
+text-decoration: none;
+}
+/* Footer */
+footer {
+text-align: center;
+padding: 1.5rem;
+background-color: var(--secondary);
+color: white;
+margin-top: 2rem;
+}
+footer nav {
+margin-top: 0.5rem;
+}
+footer a {
+color: var(--primary);
+text-decoration: none;
+}
+</style>
+    </head>
+    <body>
+        <header>
+            <h1>Amirul Madjid Ibrahim - Data Analyst</h1>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#tentang">Tentang</a>
+                    </li>
+                    <li>
+                        <a href="proyek">Project</a>
+                    </li>
+                    <li>
+                        <a href="#kontak">Kontak</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="hero">
+                <figure>
+                    <img scr="img/amir.jpg" alt="ini foto amirul" width="200" />
+                    <figcaption>
+                        Selamat Datang! Saya adalah mahasiswa kelas pemrograman web 1
+                    </figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>Tentang Saya</h2>
+                <p> 
+                    Halo! Nama saya <b>Amirul Madjid Ibrahim</b>, seorang mahasiswa Teknik Informatika sekaligus calon Data Analyst 
+                yang penuh semangat dalam mengeksplorasi dunia teknologi. Saya memiliki ketertarikan mendalam terhadap 
+                <i>data analysis</i>, pengembangan aplikasi, serta bagaimana sebuah sistem digital dapat membantu 
+                memecahkan masalah nyata dalam kehidupan sehari-hari. 
+                Dengan latar belakang akademik di bidang informatika, saya terbiasa menggunakan logika, kreativitas, 
+                dan pemecahan masalah sebagai dasar dalam setiap pekerjaan yang saya lakukan.
+                </p>
+
+                <p>
+                Saya percaya bahwa data adalah aset berharga di era digital saat ini, dan melalui pengolahan serta analisis 
+                yang tepat, data mampu memberikan wawasan baru yang berguna untuk pengambilan keputusan. 
+                Karena itu, saya terus berusaha meningkatkan keterampilan di bidang pemrograman, database, hingga 
+                visualisasi data, agar dapat menghadirkan solusi yang inovatif dan bermanfaat.
+                </p>
+
+                <aside>
+                    <h3>Keahlian Saya</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>GitHub</li>
+                    </ul>
+                </aside>
+            </section>
+
+            <section>
+                <h2>Hubungi Saya</h2>
+                <address>
+                    Email:
+                    <a href="mailto:madjidamirul@gmail.com">madjidamirul@gmail.com</a>
+                    Linkedin:
+                    <a href="" target="_blank"
+                    ></a>
+                </address>
+            </section>
+        </main>
+        <footer>
+            <p><time datetime="2025-10-02">2025</time> &copy; Amirul Madjid Ibrahim</p>
+            <nav>
+                <a 
+            </nav>
+        </footer>
+    </body>
+</html>
